@@ -1,0 +1,26 @@
+# Core
+python-dotenv
+
+# Web scraping / parsing
+requests
+beautifulsoup4
+lxml
+
+# Text processing
+nltk
+
+# Embeddings (local & free)
+sentence-transformers
+
+# Vector database
+chromadb
+
+# API backend
+fastapi
+uvicorn
+
+# Optional UI
+streamlit
+
+# HTTP client
+httpx
